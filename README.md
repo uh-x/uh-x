@@ -35,18 +35,6 @@ Here are some of my latest activities on GitHub:
 
 Currently, I don't have any blog posts to share. Stay tuned!
 
-## ⏱ Weekly Development Breakdown
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-NOTE: This does not indicate my skill level or language proficiency, it's merely a GitHub metric of which languages I have the most code of on GitHub.
-
-## 💻 Technology Breakdown
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uh-x&layout=compact&theme=tokyonight" />
-</p>
-
 ## Connect with Me
 
 <!---
